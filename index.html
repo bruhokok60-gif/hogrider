@@ -10,17 +10,20 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="topbar" aria-label="Language">
+  <button data-lang="uk">UA</button><span>|</span><button data-lang="en">EN</button>
+</div>
 <header class="header">
   <a class="logo" href="#/">LIMEKO <svg width="28" height="24" viewBox="0 0 28 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M3 8l5 5 6-9 6 9 5-5-2 12H5z"/></svg></a>
   <form class="search" id="searchForm">
-    <input id="searchInput" placeholder="Пошук" autocomplete="off">
-    <button class="btn-pink" type="submit">Знайти</button>
+    <input id="searchInput" data-i18n-ph="search" autocomplete="off">
+    <button class="btn-pink" type="submit" data-i18n="find"></button>
   </form>
-  <a class="btn-pink catalog-btn" href="#/catalog">Каталог ⠿</a>
+  <a class="btn-pink catalog-btn" href="#/catalog"><span data-i18n="catalog"></span> ⠿</a>
   <nav class="icons">
-    <a href="#/cart" title="Кошик"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M2 3h3l3 12h10l3-9H6"/><circle cx="9" cy="20" r="1.5" fill="#000"/><circle cx="17" cy="20" r="1.5" fill="#000"/></svg><span id="cartCount" class="badge"></span></a>
-    <a href="#/checkout" title="Профіль"><svg viewBox="0 0 24 24" fill="#000"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-7 9-7s9 2 9 7z"/></svg></a>
-    <a href="#/favorites" title="Улюблене"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M12 21S3 14.5 3 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 9 2.5C21 14.5 12 21 12 21z"/></svg></a>
+    <a href="#/cart" data-i18n-title="cart_t"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M2 3h3l3 12h10l3-9H6"/><circle cx="9" cy="20" r="1.5" fill="#000"/><circle cx="17" cy="20" r="1.5" fill="#000"/></svg><span id="cartCount" class="badge"></span></a>
+    <a href="#/account" data-i18n-title="profile"><svg viewBox="0 0 24 24" fill="#000"><circle cx="12" cy="8" r="4.5"/><path d="M3 21c0-5 4-7 9-7s9 2 9 7z"/></svg></a>
+    <a href="#/favorites" data-i18n-title="favs_t"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M12 21S3 14.5 3 8.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 9 2.5C21 14.5 12 21 12 21z"/></svg></a>
   </nav>
 </header>
 
@@ -39,6 +42,7 @@
   </div>
 </footer>
 <script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
